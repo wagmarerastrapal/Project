@@ -1,0 +1,7 @@
+my-devops-project/
+│
+├── src/
+│   └── app.py
+├── tests/
+│   └── test_app.py
+└── .travis.yml
